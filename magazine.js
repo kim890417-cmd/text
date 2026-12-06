@@ -10,7 +10,8 @@
     document.querySelector('.purpose-categories'),
     document.querySelector('.home-top'),
     document.querySelector('#tools'),
-    document.querySelector('.home-brand-tagline')
+    document.querySelector('.home-brand-tagline'),
+    document.querySelector('.latest-section')
   ].filter(Boolean);
 
   const filterArticles = () => {
