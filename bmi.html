@@ -22,8 +22,6 @@
 <meta content="https://healthfit100.com/images/thumbnails/tool_bmi.png" property="og:image"/>
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="https://healthfit100.com/images/thumbnails/tool_bmi.png" name="twitter:image"/>
-<link href="style.css" rel="stylesheet"/>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3406696816625207"></script>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/style.css" rel="stylesheet"/>
 <link href="https://healthfit100.com/bmi" rel="canonical"/>
@@ -119,8 +117,8 @@
 
 <h2>공인 참고 자료 및 함께 읽으면 좋은 심층 가이드</h2>
 <ul>
-  <li><a href="https://general.kosso.or.kr/" rel="noopener noreferrer" target="_blank">대한비만학회: 한국인 비만 진료지침 ↗</a></li>
-  <li><a href="https://health.kdca.go.kr/" rel="noopener noreferrer" target="_blank">질병관리청 국가건강정보포털: 비만 및 복부비만 기준 ↗</a></li>
+  <li><a href="https://general.kosso.or.kr/html/?pmode=obesity" rel="noopener noreferrer" target="_blank">대한비만학회(KSSO): 한국인 비만 및 허리둘레 진단 기준 ↗</a></li>
+  <li><a href="https://www.cdc.gov/bmi/adult-calculator/bmi-categories.html" rel="noopener noreferrer" target="_blank">미국 질병통제예방센터(CDC): Adult BMI Categories &amp; Limitations ↗</a></li>
   <li><a href="/health/bmi-calculator-korean-standard/">한국인 BMI 비만 기준과 WHO 아시아 태평양 차이 자세히 보기 →</a></li>
   <li><a href="/health/standard-weight-calculator-height-male-female/">표준체중 계산기 남자 여자 공식과 키별 적정 몸무게 비교 →</a></li>
   <li><a href="/health/body-fat-loss-calorie-deficit-calculator/">체지방률 평균 범위와 7,700kcal 감량 공식 알아보기 →</a></li>
@@ -130,7 +128,6 @@
 </div>
 <section class="sns-share-bar" aria-label="콘텐츠 공유하기">
 <div class="sns-share-header">
-<span class="sns-share-icon">📤</span>
 <strong class="sns-share-title">계산기 공유하기</strong>
 <span class="sns-share-subtitle">가족, 지인과 함께 나의 건강 수치를 계산해 보세요</span>
 </div>
@@ -243,14 +240,15 @@
         return;
       }
       const m = h / 100;
-      const bmi = w / (m * m);
+      const bmiRaw = w / (m * m);
+      const bmi = Math.round(bmiRaw * 10) / 10;
       let category, color;
       if (bmi < 18.5) { category = '저체중'; color = '#f39c12'; }
-      else if (bmi < 23) { category = '정상'; color = '#28a745'; }
-      else if (bmi < 25) { category = '과체중 (위험체중)'; color = '#f39c12'; }
-      else if (bmi < 30) { category = '비만 1단계'; color = '#e74c3c'; }
-      else if (bmi < 35) { category = '비만 2단계'; color = '#c0392b'; }
-      else { category = '비만 3단계 (고도비만)'; color = '#922b21'; }
+      else if (bmi < 23.0) { category = '정상'; color = '#28a745'; }
+      else if (bmi < 25.0) { category = '비만전단계 (과체중)'; color = '#f39c12'; }
+      else if (bmi < 30.0) { category = '1단계 비만'; color = '#e74c3c'; }
+      else if (bmi < 35.0) { category = '2단계 비만'; color = '#c0392b'; }
+      else { category = '3단계 비만 (고도비만)'; color = '#922b21'; }
 
       const standard = (22 * m * m).toFixed(1);
       document.getElementById('bmi-value').textContent = bmi.toFixed(1);
@@ -259,7 +257,7 @@
       catEl.style.color = color;
       document.getElementById('bmi-value').style.color = color;
       document.getElementById('standard-weight').textContent =
-        `키 ${h}cm 기준 표준체중은 약 ${standard}kg 입니다.`;
+        `키 ${h}cm 기준 BMI 22 참고 체중은 약 ${standard}kg 입니다 (표시값 소수점 첫째 자리 반올림 기준 판정).`;
       document.getElementById('result-area').style.display = 'block';
     });
   </script>

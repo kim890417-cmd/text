@@ -13,10 +13,10 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="index, follow" name="robots"/>
-<title>알코올 분해 시간 계산기: 위드마크 공식과 소주·맥주·와인 술 깨는 시간 | 건강노트</title>
-<meta name="description" content="소주, 맥주, 와인, 막걸리 음주량과 체중·성별을 입력해 순수 알코올 양과 예상 분해 시간을 계산하세요. 주종별 칼로리 비교표와 음주운전 주의사항을 함께 제공합니다."/>
-<meta property="og:title" content="알코올 분해 시간 계산기: 위드마크 공식과 소주·맥주·와인 술 깨는 시간 | 건강노트"/>
-<meta property="og:description" content="소주, 맥주, 와인, 막걸리 음주량과 체중·성별을 입력해 순수 알코올 양과 예상 분해 시간을 계산하세요. 주종별 칼로리 비교표와 음주운전 주의사항을 함께 제공합니다."/>
+<title>술의 알코올량 계산기: 소주·맥주·와인 순수 알코올(g)과 열량 비교 | 건강노트</title>
+<meta name="description" content="소주, 맥주, 와인, 막걸리 잔 수와 도수로 순수 알코올 중량(g)과 참고 열량을 비교하세요. 술 깨는 시간이나 운전 가능 시각은 제공하지 않습니다."/>
+<meta property="og:title" content="술의 알코올량 계산기: 소주·맥주·와인 순수 알코올(g)과 열량 비교 | 건강노트"/>
+<meta property="og:description" content="소주, 맥주, 와인, 막걸리 잔 수와 도수로 순수 알코올 중량(g)과 참고 열량을 비교하세요. 술 깨는 시간이나 운전 가능 시각은 제공하지 않습니다."/>
 <meta content="website" property="og:type"/>
 <meta content="https://healthfit100.com/images/thumbnails/tool_alcohol.png" property="og:image"/>
 <meta content="summary_large_image" name="twitter:card"/>
@@ -25,7 +25,6 @@
 <meta content="https://healthfit100.com/alcohol" property="og:url"/>
 <link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="/style.css" rel="stylesheet"/>
-<script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3406696816625207"></script>
 <style>
     .alcohol-input-grid {
       display: grid;
@@ -49,7 +48,7 @@
       box-sizing: border-box;
     }
   </style>
-<link href="/magazine.css?v=20261106-footerapp" rel="stylesheet"/><meta property="og:site_name" content="건강노트"/><meta name="twitter:title" content="알코올 분해 시간 계산기: 위드마크 공식과 소주·맥주·와인 술 깨는 시간 | 건강노트"/><meta name="twitter:description" content="소주, 맥주, 와인, 막걸리 음주량과 체중·성별을 입력해 순수 알코올 양과 예상 분해 시간을 계산하세요. 주종별 칼로리 비교표와 음주운전 주의사항을 함께 제공합니다."/><meta name="keywords" content="알코올 분해 시간 계산기, 위드마크 공식 계산기, 소주 술 깨는 시간, 혈중알코올농도 계산, 술 칼로리"/>
+<link href="/magazine.css?v=20261106-footerapp" rel="stylesheet"/><meta property="og:site_name" content="건강노트"/><meta name="twitter:title" content="술의 알코올량 계산기: 소주·맥주·와인 순수 알코올(g)과 열량 비교 | 건강노트"/><meta name="twitter:description" content="소주, 맥주, 와인, 막걸리 잔 수와 도수로 순수 알코올 중량(g)과 참고 열량을 비교하세요. 술 깨는 시간이나 운전 가능 시각은 제공하지 않습니다."/><meta name="keywords" content="술의 알코올량 계산기, 위드마크 공식 계산기, 소주 술 깨는 시간, 혈중알코올농도 계산, 술 칼로리"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -58,7 +57,7 @@
       "@type": "WebApplication",
       "name": "알코올 분해 시간 및 음주량 계산기 (위드마크 공식)",
       "url": "https://healthfit100.com/alcohol",
-      "description": "소주, 맥주, 와인, 막걸리 음주량과 체중·성별을 입력해 순수 알코올 양과 예상 분해 시간을 계산하세요. 주종별 칼로리 비교표와 음주운전 주의사항을 함께 제공합니다.",
+      "description": "소주, 맥주, 와인, 막걸리 잔 수와 도수로 순수 알코올 중량(g)과 참고 열량을 비교하세요. 술 깨는 시간이나 운전 가능 시각은 제공하지 않습니다.",
       "applicationCategory": "HealthApplication",
       "operatingSystem": "All",
       "inLanguage": "ko-KR",
@@ -129,30 +128,29 @@
 </section>
 <hr class="divider"/>
 <article class="content-rich">
-<h2>위드마크(Widmark) 공식의 원리와 알코올 분해 시간 계산법</h2>
-<p>술을 마신 뒤 혈중알코올농도(BAC)가 얼마나 올라가고 언제쯤 체내에서 완전히 분해되는지 추정할 때 가장 널리 쓰이는 공식이 <strong>위드마크(Widmark) 공식</strong>입니다. 위드마크 공식은 섭취한 순수 알코올 양(g)을 체중과 성별 계수(남성 약 0.68~0.86, 여성 약 0.55~0.64)로 나누어 최고 혈중알코올농도를 추정한 뒤, 간이 시간당 분해하는 속도(평균 시간당 0.015%p, 보수적 기준 0.008~0.012%p)를 적용해 분해 시간을 계산합니다.</p>
-<p>순수 알코올 중량(g)은 <strong>음주량(mL) × 도수(%) ÷ 100 × 알코올 비중(0.7894)</strong>으로 구합니다. 예를 들어 도수 16.5% 소주 1병(360mL)에는 약 46.9g의 순수 알코올이 들어 있으며, 체중 70kg 성인 남성이 이를 모두 마시면 체내에서 완전히 분해되는 데 평균 4~6시간 이상이 걸립니다. 여성은 체수분 비율이 상대적으로 낮고 위장 내 알코올 분해 효소(ADH) 활성도 차이가 있어 같은 양을 마셔도 혈중 농도가 더 높고 분해 시간이 길어집니다.</p>
+<h2>순수 알코올 중량(g) 계산 공식과 주종별 비교</h2>
+<p>술의 종류마다 도수와 한 잔의 용량이 달라 잔 수만 세면 실제 알코올 섭취량을 과소평가하기 쉽습니다. 섭취한 순수 알코올 중량(g)은 <strong>음주량(mL) × 도수(%) ÷ 100 × 알코올 비중(0.7894)</strong>으로 구합니다. 예를 들어 도수 16.5% 소주 1병(360mL)에는 약 46.9g, 도수 4.5% 맥주 500mL 한 잔에는 약 17.8g의 순수 알코올이 들어 있습니다.</p>
+<p>이 계산기는 주종별 도수와 용량을 기준으로 <strong>순수 알코올량(g)을 비교하는 참고 도구</strong>입니다. 혈중알코올농도(BAC) 추정 공식인 위드마크(Widmark) 공식은 체수분 비율, 성별, 공복 여부, 간 대사 효소(ADH·ALDH2)의 유전적 차이에 따라 실제 수치와 크게 어긋날 수 있으므로, 이 페이지에서는 혈중농도나 술 깨는 시간, 운전 가능 시각을 계산하지 않습니다.</p>
 
-<div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:0.95rem;"><thead><tr><th style="padding:10px 12px;border:1px solid #cbd5e1;background:#f1f5f9;text-align:left;font-weight:700;">주종 및 기준량</th><th style="padding:10px 12px;border:1px solid #cbd5e1;background:#f1f5f9;text-align:left;font-weight:700;">평균 도수</th><th style="padding:10px 12px;border:1px solid #cbd5e1;background:#f1f5f9;text-align:left;font-weight:700;">순수 알코올 양</th><th style="padding:10px 12px;border:1px solid #cbd5e1;background:#f1f5f9;text-align:left;font-weight:700;">열량 (알코올+당류)</th><th style="padding:10px 12px;border:1px solid #cbd5e1;background:#f1f5f9;text-align:left;font-weight:700;">체중 70kg 남성 예상 분해 시간</th></tr></thead><tbody><tr><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">소주 1병 (360mL)</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">16.0 ~ 16.5%</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 45 ~ 47g</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 380 ~ 400kcal</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 4.5 ~ 6시간</td></tr><tr><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">맥주 1캔 (500mL)</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">4.5 ~ 5.0%</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 18 ~ 20g</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 210 ~ 240kcal</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 2 ~ 2.5시간</td></tr><tr><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">와인 1잔 (150mL)</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">12.0 ~ 13.5%</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 14 ~ 16g</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 115 ~ 135kcal</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 1.5 ~ 2시간</td></tr><tr><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">막걸리 1병 (750mL)</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">6.0%</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 35.5g</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 340 ~ 370kcal</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 3.5 ~ 4.5시간</td></tr><tr><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">위스키 1샷 (45mL)</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">40.0%</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 14.2g</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 100 ~ 105kcal</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 1.5 ~ 2시간</td></tr></tbody></table></div>
+<div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;margin:18px 0;font-size:0.95rem;"><thead><tr><th style="padding:10px 12px;border:1px solid #cbd5e1;background:#f1f5f9;text-align:left;font-weight:700;">주종 및 기준량</th><th style="padding:10px 12px;border:1px solid #cbd5e1;background:#f1f5f9;text-align:left;font-weight:700;">참고 도수</th><th style="padding:10px 12px;border:1px solid #cbd5e1;background:#f1f5f9;text-align:left;font-weight:700;">순수 알코올량 (계산값)</th><th style="padding:10px 12px;border:1px solid #cbd5e1;background:#f1f5f9;text-align:left;font-weight:700;">참고 열량 (알코올+탄수화물)</th></tr></thead><tbody><tr><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">소주 1병 (360mL)</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">16.0 ~ 16.5%</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 45.5 ~ 46.9g</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 320 ~ 400kcal (제품별 상이)</td></tr><tr><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">맥주 1캔 (500mL)</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">4.5 ~ 5.0%</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 17.8 ~ 19.7g</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 210 ~ 240kcal</td></tr><tr><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">와인 1잔 (150mL)</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">12.0 ~ 13.5%</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 14.2 ~ 16.0g</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 115 ~ 135kcal</td></tr><tr><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">막걸리 1병 (750mL)</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">6.0%</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 35.5g</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 340 ~ 370kcal</td></tr><tr><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">위스키 1샷 (45mL)</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">40.0%</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 14.2g</td><td style="padding:10px 12px;border:1px solid #e2e8f0;vertical-align:top;">약 100 ~ 105kcal</td></tr></tbody></table></div>
 
-<h2>계산기 수치만 믿고 운전하면 절대 안 되는 이유</h2>
-<p>알코올 분해 속도는 <strong>유전적 아세트알데히드 분해 효소(ALDH2) 활성도, 공복 음주 여부, 간 기능, 피로도와 수면 부족</strong>에 따라 개인차가 2배 이상 벌어질 수 있습니다. 술을 마시면 얼굴이 쉽게 붉어지는 체질은 아세트알데히드가 체내에 오래 잔류해 분해 속도가 훨씬 느리며, 전날 밤 소주 2병 이상 과음한 경우 다음 날 아침 출근 시간에도 혈중알코올농도가 도로교통법상 면허 정지 기준(0.03% 이상)을 넘길 수 있습니다.</p>
-<p>따라서 이 계산기는 음주량과 열량, 간 부담을 스스로 점검하는 <strong>건강 관리 참고용</strong>으로만 사용해야 하며, 음주 후 운전 가능 여부를 판단하는 근거로 절대 사용해서는 안 됩니다. 숙취와 간 손상을 줄이려면 음주 전 단백질과 식이섬유가 포함된 식사를 먼저 하고, 술 1잔당 물 1잔을 번갈아 마시며, 일주일에 최소 2~3일 이상은 간이 회복할 수 있는 금주일을 두는 것이 권장됩니다.</p>
+<h2>시간 계산으로 운전 가능 여부를 판단하면 안 되는 이유</h2>
+<p>알코올 분해 속도는 <strong>유전적 아세트알데히드 분해 효소(ALDH2) 활성도, 공복 음주 여부, 간 기능, 피로도와 수면 상태</strong>에 따라 개인차가 매우 큽니다. 술을 마시면 얼굴이 쉽게 붉어지는 체질은 아세트알데히드가 체내에 오래 잔류하며, 전날 과음한 경우 숙취가 덜 느껴지더라도 다음 날 아침 혈중알코올농도가 도로교통법상 단속 기준(0.03% 이상)을 넘길 수 있습니다.</p>
+<p>따라서 어떤 시간표나 계산식도 음주 후 운전 가능 여부를 판단하는 근거로 사용할 수 없습니다. 음주한 날과 과음 다음 날에는 시간 계산에 의존하지 말고 대중교통이나 대리운전을 이용해야 합니다.</p>
 
 <h2>공인 참고 자료 및 함께 읽으면 좋은 심층 가이드</h2>
 <ul>
-  <li><a href="https://health.kdca.go.kr/" rel="noopener noreferrer" target="_blank">질병관리청 국가건강정보포털: 음주와 건강 및 저위험 음주 가이드라인 ↗</a></li>
+  <li><a href="https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/hangovers" rel="noopener noreferrer" target="_blank">미국 국립알코올남용·중독연구소(NIAAA): 숙취와 알코올 대사 안내 ↗</a></li>
   <li><a href="https://www.who.int/news-room/fact-sheets/detail/alcohol" rel="noopener noreferrer" target="_blank">세계보건기구(WHO): 알코올 섭취와 건강 영향 팩트시트 ↗</a></li>
-  <li><a href="/health/soju-alcohol-breakdown-hangover-time/">소주 술 깨는 시간 계산법과 위드마크 공식 상세 분석 →</a></li>
-  <li><a href="/health/wine-calories-sugar-hangover-guide/">와인 1잔 칼로리와 당류 함량, 레드 vs 화이트 숙취 비교 →</a></li>
-  <li><a href="/health/liver-enzymes-ast-alt-guide/">건강검진 간수치 AST, ALT 정상 범위와 음주 영향 →</a></li>
+  <li><a href="/health/soju-alcohol-breakdown-hangover-time/">소주 알코올량 계산법과 분해 속도 개인차 정리 →</a></li>
+  <li><a href="/health/wine-calories-sugar-hangover-guide/">와인 1잔 칼로리와 당류 함량, 레드 vs 화이트 비교 →</a></li>
+  <li><a href="/health/liver-enzymes-ast-alt-guide/">건강검진 간수치 AST, ALT 참고 범위와 음주 영향 →</a></li>
 </ul>
 <p class="ymyl-disclaimer" style="font-size:13px;color:#64748b;margin-top:24px;padding:14px 16px;background:#f9fafb;border-left:3px solid #94a3b8;line-height:1.65;">안내: 이 도구의 계산 결과와 해설은 공인 기관의 기준을 바탕으로 정리한 일반적인 건강 정보이며, 개인의 의학적 진단이나 처방, 법적 판단을 대신하지 않습니다. 건강 상태나 복약과 관련된 결정은 반드시 의사, 약사 등 전문 의료진과 상의하시기 바랍니다.</p>
 </article>
 </div>
 <section class="sns-share-bar" aria-label="콘텐츠 공유하기">
 <div class="sns-share-header">
-<span class="sns-share-icon">📤</span>
 <strong class="sns-share-title">계산기 공유하기</strong>
 <span class="sns-share-subtitle">가족, 지인과 함께 나의 건강 수치를 계산해 보세요</span>
 </div>
