@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://healthfit100.com/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://healthfit100.com/blog</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://healthfit100.com/topics/diet/</loc>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://healthfit100.com/topics/nutrition/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://healthfit100.com/topics/life/</loc>
@@ -79,6 +79,10 @@
   <url>
     <loc>https://healthfit100.com/terms</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://healthfit100.com/health/vitamin-d-magnesium-combination-timing/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://healthfit100.com/health/iron-supplement-coffee-tea-absorption-gap/</loc>
@@ -324,5 +328,4 @@
     <loc>https://healthfit100.com/health/supplement-upper-intake-limit-overdose/</loc>
     <lastmod>2026-12-06</lastmod>
   </url>
-  <url><loc>https://healthfit100.com/health/vitamin-d-magnesium-combination-timing/</loc><lastmod>2026-12-23</lastmod></url>
 </urlset>
